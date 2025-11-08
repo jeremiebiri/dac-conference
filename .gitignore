@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+shared/docker_pythorch/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+# shared/logs/
+# shared/logs/**
+
+# Docker
+*.pid
+.dockerignore
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Data files (if you want to exclude large datasets)
+# Uncomment the following lines if needed:
+shared/openmedtext/
+shared/OpenMedText/
+# *.csv
+# *.png
+
+# Git
+.git/

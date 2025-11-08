@@ -1,0 +1,20 @@
+Metric,Value,Unit
+Total Clients,4,count
+Total Rounds,3,count
+Total Updates Received,12,count
+PQC Algorithm,ML-KEM-512,algorithm
+Cipher Size,768,bytes
+Avg CPU Usage,10.34,%
+Avg RAM Usage,31.23,%
+Avg Training Latency,0.0114,seconds
+Avg Decryption Time,0.1159,milliseconds
+Total Training Time,0.1365,seconds
+Total Decryption Time,0.0014,seconds
+Total Data Transferred,9216,bytes
+Experiment Duration,14.22,seconds
+System Throughput,0.8441,updates/sec
+Crypto Overhead Ratio,1.0192,%
+CPU Std Dev,2.75,%
+RAM Std Dev,0.08,%
+Latency Std Dev,0.0070,seconds
+Decrypt Time Std Dev,0.0831,milliseconds

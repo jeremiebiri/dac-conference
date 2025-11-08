@@ -1,0 +1,64 @@
+version: '3.8'
+
+services:
+  aggregator:
+    build: ./aggregator
+    container_name: aggregator
+    volumes:
+      - ./shared/logs:/logs
+      - ./shared/openmedtext:/data/openmedtext
+    networks:
+      - flnet
+    ports:
+      - "8000:8000"
+    environment:
+      - AGGREGATOR_HOST=aggregator
+      - CLIENT_COUNT=4
+
+  client1:
+    build: ./client
+    container_name: client1
+    environment:
+      - CLIENT_ID=client1
+      - AGGREGATOR_URL=http://aggregator:8000
+    volumes:
+      - ./shared/openmedtext:/app/data/openmedtext
+      - ./shared/logs:/logs
+    networks: [flnet]
+
+  client2:
+    build: ./client
+    container_name: client2
+    environment:
+      - CLIENT_ID=client2
+      - AGGREGATOR_URL=http://aggregator:8000
+    volumes:
+      - ./shared/openmedtext:/app/data/openmedtext
+      - ./shared/logs:/logs
+    networks: [flnet]
+
+  client3:
+    build: ./client
+    container_name: client3
+    environment:
+      - CLIENT_ID=client3
+      - AGGREGATOR_URL=http://aggregator:8000
+    volumes:
+      - ./shared/openmedtext:/app/data/openmedtext
+      - ./shared/logs:/logs
+    networks: [flnet]
+
+  client4:
+    build: ./client
+    container_name: client4
+    environment:
+      - CLIENT_ID=client4
+      - AGGREGATOR_URL=http://aggregator:8000
+    volumes:
+      - ./shared/openmedtext:/app/data/openmedtext
+      - ./shared/logs:/logs
+    networks: [flnet]
+
+networks:
+  flnet:
+    driver: bridge

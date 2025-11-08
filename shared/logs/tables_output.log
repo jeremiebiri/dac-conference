@@ -1,0 +1,53 @@
+
+======================================================================
+  FEDERATED LEARNING - STATISTICAL TABLES GENERATOR
+======================================================================
+
+Generating tables...
+----------------------------------------------------------------------
+
+[1/8] Aggregator performance table...
+✓ Table 1: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/tables/table1_aggregator_performance.csv
+[2/8] Client resource utilization table...
+✓ Table 2: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/tables/table2_client_resources.csv
+[3/8] Per-round analysis table...
+✓ Table 3: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/tables/table3_per_round_analysis.csv
+[4/8] Individual client tables...
+✓ Table 4.1: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/tables/table4_client1_detailed.csv
+✓ Table 4.2: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/tables/table4_client2_detailed.csv
+✓ Table 4.3: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/tables/table4_client3_detailed.csv
+✓ Table 4.4: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/tables/table4_client4_detailed.csv
+[5/8] Communication overhead table...
+✓ Table 5: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/tables/table5_communication_overhead.csv
+[6/8] Comparative performance table...
+✓ Table 6: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/tables/table6_comparative_performance.csv
+[7/8] System summary statistics...
+✓ Table 7: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/tables/table7_system_summary.csv
+[8/8] LaTeX formatted tables...
+✓ Table 1: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/tables/table1_aggregator_performance.csv
+✓ LaTeX Table 1: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/tables/latex_table1_aggregator.tex
+✓ LaTeX Table 2: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/tables/latex_table2_resources.tex
+
+[Bonus] Generating Markdown report...
+✓ Markdown Report: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/tables/analysis_report.md
+
+======================================================================
+✓ All tables generated successfully!
+✓ Output directory: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/tables
+======================================================================
+
+Generated files:
+   1. analysis_report.md                            (  8867 bytes)
+   2. latex_table1_aggregator.tex                   (   481 bytes)
+   3. latex_table2_resources.tex                    (   521 bytes)
+   4. table1_aggregator_performance.csv             (   460 bytes)
+   5. table2_client_resources.csv                   (   708 bytes)
+   6. table3_per_round_analysis.csv                 (   564 bytes)
+   7. table4_client1_detailed.csv                   (   310 bytes)
+   8. table4_client2_detailed.csv                   (   313 bytes)
+   9. table4_client3_detailed.csv                   (   313 bytes)
+  10. table4_client4_detailed.csv                   (   310 bytes)
+  11. table5_communication_overhead.csv             (   509 bytes)
+  12. table6_comparative_performance.csv            (   732 bytes)
+  13. table7_system_summary.csv                     (   588 bytes)
+

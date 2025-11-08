@@ -1,0 +1,21 @@
+=== Raw log preview ===
+  client_id  decrypt_time  cipher_len     timestamp
+0   client1      0.000154         768  1.762588e+09
+1   client1      0.000066         768  1.762588e+09
+2   client1      0.000180         768  1.762588e+09
+3   client2      0.000080         768  1.762588e+09
+4   client2      0.000066         768  1.762588e+09
+
+=== Summary per client ===
+  client_id  avg_decrypt_time  std_decrypt_time  avg_cipher_len  count
+0   client1          0.000133          0.000060           768.0      3
+1   client2          0.000080          0.000014           768.0      3
+2   client3          0.000171          0.000159           768.0      3
+3   client4          0.000079          0.000010           768.0      3
+
+Saved summary -> /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/aggregator_summary.csv
+Plot saved to /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/latency_barplot.png
+/home/jeremie/Desktop/umons/research/docker_deca/shared/logs/client4_cpu_log.csv: Avg CPU=7.83%, Avg RAM=31.20%, Avg Latency=0.01s
+/home/jeremie/Desktop/umons/research/docker_deca/shared/logs/client2_cpu_log.csv: Avg CPU=13.37%, Avg RAM=31.33%, Avg Latency=0.01s
+/home/jeremie/Desktop/umons/research/docker_deca/shared/logs/client3_cpu_log.csv: Avg CPU=12.40%, Avg RAM=31.20%, Avg Latency=0.02s
+/home/jeremie/Desktop/umons/research/docker_deca/shared/logs/client1_cpu_log.csv: Avg CPU=7.77%, Avg RAM=31.20%, Avg Latency=0.01s

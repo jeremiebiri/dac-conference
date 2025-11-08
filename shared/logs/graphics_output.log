@@ -1,0 +1,42 @@
+/home/jeremie/Desktop/umons/research/docker_deca/aggregator/graphics.py:66: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  bp = ax2.boxplot(data_to_plot, labels=clients, patch_artist=True)
+
+============================================================
+  FEDERATED LEARNING - COMPREHENSIVE GRAPHICS GENERATOR
+============================================================
+
+Generating graphics...
+------------------------------------------------------------
+
+[1/7] Aggregator decryption analysis...
+✓ Saved: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/graphics/aggregator_decryption_analysis.png
+[2/7] Client resource usage analysis...
+✓ Saved: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/graphics/client_resource_usage.png
+[3/7] Client latency analysis...
+✓ Saved: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/graphics/client_latency_analysis.png
+[4/7] Individual client detailed analysis...
+✓ Saved: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/graphics/client4_detailed_analysis.png
+✓ Saved: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/graphics/client2_detailed_analysis.png
+✓ Saved: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/graphics/client3_detailed_analysis.png
+✓ Saved: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/graphics/client1_detailed_analysis.png
+[5/7] Overall system summary...
+✓ Saved: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/graphics/overall_system_summary.png
+[6/7] Communication & cryptography analysis...
+✓ Saved: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/graphics/communication_analysis.png
+
+============================================================
+✓ All graphics generated successfully!
+✓ Output directory: /home/jeremie/Desktop/umons/research/docker_deca/shared/logs/graphics
+============================================================
+
+Generated files:
+  1. aggregator_decryption_analysis.png
+  2. client1_detailed_analysis.png
+  3. client2_detailed_analysis.png
+  4. client3_detailed_analysis.png
+  5. client4_detailed_analysis.png
+  6. client_latency_analysis.png
+  7. client_resource_usage.png
+  8. communication_analysis.png
+  9. overall_system_summary.png
+

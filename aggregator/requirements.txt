@@ -1,0 +1,5 @@
+flask
+pqcrypto
+numpy
+pandas
+matplotlib
