@@ -39,7 +39,7 @@ Thumbs.db
 
 # Data files (if you want to exclude large datasets)
 # Uncomment the following lines if needed:
-shared/openmedtext/
+# shared/openmedtext/
 shared/OpenMedText/
 # *.csv
 # *.png
